@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Sign Up – NexLearn</title>
+  <meta name="description" content="Buat akun NexLearn gratis dan mulai belajar dari ribuan kursus premium."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div id="toastContainer" class="toast-container"></div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo"><div class="logo-icon">🚀</div>NexLearn</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="signin.html" class="btn btn-outline">Sign In</a>
+    <a href="signup.html" class="btn btn-primary">Get Started</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+  <div class="mobile-actions">
+    <a href="signin.html" class="btn btn-outline">Sign In</a>
+    <a href="signup.html" class="btn btn-primary">Get Started</a>
+  </div>
+</div>
+
+<div class="auth-wrapper">
+  <div class="auth-card animate-fade-up">
+    <div class="auth-card-header">
+      <div class="auth-icon">🎓</div>
+      <h1>Mulai Petualanganmu!</h1>
+      <p>Buat akun gratis dan mulai belajar hari ini</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:1rem">
+      <button type="button" class="btn btn-outline btn-full" onclick="showToast('Menghubungkan ke Google... 🔗')">🌐 Daftar dengan Google</button>
+      <button type="button" class="btn btn-outline btn-full" onclick="showToast('Menghubungkan ke GitHub... 🔗')">💻 Daftar dengan GitHub</button>
+    </div>
+    <div class="auth-divider">atau daftar dengan email</div>
+    <form id="signupForm" novalidate>
+      <div class="form-group">
+        <label for="fullName">Nama Lengkap</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">👤</span>
+          <input type="text" id="fullName" class="form-control" placeholder="Masukkan nama lengkap" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="signupEmail">Alamat Email</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">✉️</span>
+          <input type="email" id="signupEmail" class="form-control" placeholder="nama@email.com" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="signupPassword">Password</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">🔒</span>
+          <input type="password" id="signupPassword" class="form-control" placeholder="Minimal 8 karakter" required/>
+          <button type="button" class="toggle-password" aria-label="Toggle">👁️</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="confirmPassword">Konfirmasi Password</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">🔒</span>
+          <input type="password" id="confirmPassword" class="form-control" placeholder="Ulangi password" required/>
+          <button type="button" class="toggle-password" aria-label="Toggle">👁️</button>
+        </div>
+      </div>
+      <div class="form-check">
+        <input type="checkbox" id="agreeTerms"/>
+        <label for="agreeTerms">Saya menyetujui <a href="#">Syarat & Ketentuan</a> dan <a href="#">Kebijakan Privasi</a></label>
+      </div>
+      <button type="submit" id="signupBtn" class="btn btn-primary btn-full btn-lg">Buat Akun Gratis 🚀</button>
+    </form>
+    <p class="auth-footer-text">Sudah punya akun? <a href="signin.html">Masuk →</a></p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <p>© 2025 NexLearn. Hak Cipta Dilindungi.</p>
+      <p><a href="index.html" style="color:var(--purple-light)">← Kembali ke Beranda</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+document.getElementById('signupForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nm=document.getElementById('fullName').value;
+  var em=document.getElementById('signupEmail').value;
+  var pw=document.getElementById('signupPassword').value;
+  var cp=document.getElementById('confirmPassword').value;
+  var ag=document.getElementById('agreeTerms').checked;
+  var btn=document.getElementById('signupBtn');
+  if(!nm||!em||!pw||!cp){showToast('Harap isi semua field!','error');return;}
+  if(pw.length<8){showToast('Password minimal 8 karakter!','error');return;}
+  if(pw!==cp){showToast('Password tidak cocok!','error');return;}
+  if(!ag){showToast('Setujui Syarat & Ketentuan terlebih dahulu!','error');return;}
+  btn.textContent='⏳ Membuat akun...';btn.disabled=true;
+  setTimeout(function(){
+    showToast('Akun berhasil dibuat! Selamat belajar 🎉','success');
+    btn.textContent='Buat Akun Gratis 🚀';btn.disabled=false;
+    setTimeout(function(){window.location.href='signin.html';},1500);
+  },1500);
+});
+</script>
+</body>
+</html>

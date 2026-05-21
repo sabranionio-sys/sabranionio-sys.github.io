@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexLearn – Platform Belajar Digital Masa Depan</title>
+  <meta name="description" content="NexLearn adalah platform belajar online terbaik dengan ribuan kursus teknologi, desain, dan bisnis dari instruktur profesional."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">🚀</div>
+      NexLearn
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="signin.html">Sign In</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="signin.html" class="btn btn-outline">Sign In</a>
+      <a href="signup.html" class="btn btn-primary">Get Started</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+    <div class="mobile-actions">
+      <a href="signin.html" class="btn btn-outline">Sign In</a>
+      <a href="signup.html" class="btn btn-primary">Get Started</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge animate-fade">
+          <span class="badge-dot"></span>
+          ✨ Platform Belajar #1 di Indonesia
+        </div>
+        <h1 class="animate-fade-up">
+          Tingkatkan Skill,<br/>
+          Raih <span class="gradient-text">Masa Depan</span><br/>
+          Impianmu
+        </h1>
+        <p class="animate-fade-up-d1">
+          Bergabung dengan jutaan pelajar yang sudah membuktikan. Akses ribuan kursus premium
+          dari instruktur terbaik di bidang teknologi, desain, dan bisnis digital.
+        </p>
+        <div class="hero-actions animate-fade-up-d2">
+          <a href="signup.html" class="btn btn-primary btn-lg">
+            🚀 Mulai Gratis
+          </a>
+          <a href="#courses" class="btn btn-outline btn-lg">
+            📚 Jelajahi Kursus
+          </a>
+        </div>
+        <div class="hero-stats animate-fade-up-d3">
+          <div>
+            <div class="hero-stat-num" data-target="50000" data-suffix="+">0+</div>
+            <div class="hero-stat-label">Pelajar Aktif</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-target="1200" data-suffix="+">0+</div>
+            <div class="hero-stat-label">Kursus Tersedia</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-target="98" data-suffix="%">0%</div>
+            <div class="hero-stat-label">Tingkat Kepuasan</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero-visual animate-fade-up-d2">
+        <div class="hero-card-stack">
+          <div class="hero-card-float-1">
+            <div class="float-icon">🏆</div>
+            <div class="float-text">Top Instructor</div>
+            <div style="font-size:0.7rem;color:var(--text-muted)">Bersertifikat</div>
+          </div>
+          <div class="hero-card-main">
+            <div class="course-thumb">💻</div>
+            <div class="course-info">
+              <div class="course-title">Full-Stack Web Dev</div>
+              <div class="course-meta">👤 12.4k pelajar · ⭐ 4.9</div>
+            </div>
+            <div class="course-progress-bar">
+              <div class="course-progress-fill"></div>
+            </div>
+            <div class="course-progress-text">68% selesai · 4 jam tersisa</div>
+          </div>
+          <div class="hero-card-float-2">
+            <div class="float-icon">🎓</div>
+            <div class="float-text">Sertifikat Resmi</div>
+            <div style="font-size:0.7rem;color:var(--text-muted)">Diakui industri</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">✦ Keunggulan Kami</div>
+        <h2 class="section-title">Kenapa Memilih <span>NexLearn?</span></h2>
+        <p class="section-subtitle">Kami menyediakan pengalaman belajar terbaik dengan teknologi mutakhir dan instruktur berpengalaman.</p>
+      </div>
+      <div class="features-grid">
+        <div class="card reveal">
+          <div class="feature-icon purple">🎯</div>
+          <div class="feature-title">Kurikulum Terupdate</div>
+          <p class="feature-desc">Materi selalu diperbarui mengikuti perkembangan industri terbaru agar skill kamu tetap relevan.</p>
+        </div>
+        <div class="card reveal">
+          <div class="feature-icon cyan">🌐</div>
+          <div class="feature-title">Belajar Kapan Saja</div>
+          <p class="feature-desc">Akses konten dari perangkat apapun, kapan saja dan di mana saja. Tidak ada batas waktu belajar.</p>
+        </div>
+        <div class="card reveal">
+          <div class="feature-icon pink">🏅</div>
+          <div class="feature-title">Sertifikat Diakui</div>
+          <p class="feature-desc">Sertifikat kelulusan kami diakui oleh ratusan perusahaan top di Indonesia dan mancanegara.</p>
+        </div>
+        <div class="card reveal">
+          <div class="feature-icon purple">🤝</div>
+          <div class="feature-title">Komunitas Aktif</div>
+          <p class="feature-desc">Bergabung dengan forum diskusi aktif, bootcamp, dan sesi mentoring bersama para expert.</p>
+        </div>
+        <div class="card reveal">
+          <div class="feature-icon cyan">💡</div>
+          <div class="feature-title">Proyek Nyata</div>
+          <p class="feature-desc">Setiap kursus dilengkapi proyek hands-on untuk membangun portofolio yang mengesankan.</p>
+        </div>
+        <div class="card reveal">
+          <div class="feature-icon pink">💰</div>
+          <div class="feature-title">Harga Terjangkau</div>
+          <p class="feature-desc">Ratusan kursus gratis dan paket premium dengan harga yang sangat kompetitif untuk semua kalangan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">📚 Kursus Populer</div>
+        <h2 class="section-title">Mulai Belajar <span>Sekarang</span></h2>
+        <p class="section-subtitle">Pilih dari ratusan kursus yang dirancang khusus untuk membawa karirmu ke level berikutnya.</p>
+      </div>
+      <div class="courses-grid">
+        <div class="card reveal">
+          <div class="course-card-img g1">💻</div>
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-purple">Web Dev</span></div>
+          <div class="course-card-title">Full-Stack JavaScript Modern</div>
+          <div class="course-card-meta">
+            <span>👤 Budi Santoso</span>
+            <span>⏱ 48 jam</span>
+          </div>
+          <div class="course-card-footer">
+            <div class="course-rating">⭐ 4.9 <span style="color:var(--text-muted)">(3.2k)</span></div>
+            <div class="course-price">Gratis</div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="course-card-img g2">🎨</div>
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-cyan">UI/UX</span></div>
+          <div class="course-card-title">UI/UX Design Masterclass</div>
+          <div class="course-card-meta">
+            <span>👤 Sari Dewi</span>
+            <span>⏱ 32 jam</span>
+          </div>
+          <div class="course-card-footer">
+            <div class="course-rating">⭐ 4.8 <span style="color:var(--text-muted)">(2.1k)</span></div>
+            <div class="course-price">Rp 149k</div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="course-card-img g3">🤖</div>
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-pink">AI/ML</span></div>
+          <div class="course-card-title">Python & Machine Learning</div>
+          <div class="course-card-meta">
+            <span>👤 Andi Wijaya</span>
+            <span>⏱ 60 jam</span>
+          </div>
+          <div class="course-card-footer">
+            <div class="course-rating">⭐ 4.9 <span style="color:var(--text-muted)">(4.5k)</span></div>
+            <div class="course-price">Rp 199k</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+        <a href="signup.html" class="btn btn-outline btn-lg">Lihat Semua Kursus →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">💬 Testimoni</div>
+        <h2 class="section-title">Cerita <span>Sukses</span> Mereka</h2>
+        <p class="section-subtitle">Ribuan pelajar telah mengubah karir mereka bersama NexLearn.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="card reveal">
+          <div class="star-rating">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">NexLearn benar-benar mengubah hidupku. Setelah 3 bulan belajar Full-Stack, saya berhasil dapat kerja di startup unicorn dengan gaji 2x lipat!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-1">R</div>
+            <div>
+              <div class="author-name">Rizky Pratama</div>
+              <div class="author-role">Frontend Dev @ GoTo</div>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="star-rating">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">Kualitas kontennya luar biasa. Instrukturnya sangat berpengalaman dan selalu responsif di forum. Best investment ever!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-2">A</div>
+            <div>
+              <div class="author-name">Ayu Lestari</div>
+              <div class="author-role">UI/UX Designer @ Tokopedia</div>
+            </div>
+          </div>
+        </div>
+        <div class="card reveal">
+          <div class="star-rating">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">Dari nol sampai jago Python dan ML dalam 4 bulan. Proyeknya relevan banget dengan industri. Sertifikatnya juga diakui HRD!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-3">D</div>
+            <div>
+              <div class="author-name">Deni Kurniawan</div>
+              <div class="author-role">Data Scientist @ Traveloka</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-section reveal">
+        <h2>Siap Mulai Perjalananmu? 🚀</h2>
+        <p>Bergabung sekarang dan dapatkan akses gratis ke 100+ kursus pilihan. Tidak perlu kartu kredit.</p>
+        <div class="cta-actions">
+          <a href="signup.html" class="btn btn-primary btn-lg">Daftar Gratis Sekarang</a>
+          <a href="about.html" class="btn btn-outline btn-lg">Pelajari Lebih Lanjut</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon">🚀</div>
+            NexLearn
+          </a>
+          <p>Platform belajar digital terdepan untuk generasi Indonesia yang siap bersaing di era global.</p>
+          <div class="social-links" style="margin-top:1rem;">
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#courses">Kursus</a></li>
+            <li><a href="#features">Fitur</a></li>
+            <li><a href="about.html">About Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Akun</h4>
+          <ul>
+            <li><a href="signin.html">Sign In</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Sertifikat</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Bantuan</h4>
+          <ul>
+            <li><a href="contact.html">Kontak</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NexLearn. Hak Cipta Dilindungi.</p>
+        <p>Dibuat dengan ❤️ untuk Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

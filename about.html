@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>About Us – NexLearn</title>
+  <meta name="description" content="Kenali NexLearn lebih dekat – platform belajar digital terdepan di Indonesia."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .about-hero{padding:6rem 0 3rem;text-align:center}
+    .story-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center}
+    .story-text p{color:var(--text-secondary);line-height:1.8;margin-bottom:1rem;font-size:.95rem}
+    .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .stat-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-lg);padding:1.5rem;text-align:center;transition:var(--transition)}
+    .stat-card:hover{border-color:var(--border-hover);transform:translateY(-3px);box-shadow:var(--shadow-glow-purple)}
+    .stat-num{font-family:var(--font-display);font-size:2rem;font-weight:700;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .stat-label{font-size:.8rem;color:var(--text-secondary);margin-top:4px}
+    .values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+    .value-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1rem}
+    .value-title{font-family:var(--font-display);font-size:1.05rem;font-weight:600;margin-bottom:.5rem}
+    .value-desc{font-size:.85rem;color:var(--text-secondary);line-height:1.7}
+    .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+    .team-avatar{width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:700;color:#fff;margin:0 auto 1rem}
+    .team-name{font-family:var(--font-display);font-size:1.05rem;font-weight:600;margin-bottom:2px}
+    .team-role{font-size:.8rem;color:var(--purple-light);margin-bottom:.8rem}
+    .team-bio{font-size:.83rem;color:var(--text-secondary);line-height:1.7}
+    .team-card{text-align:center}
+    .timeline{position:relative;padding-left:30px;margin-top:2rem}
+    .timeline::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--border-color)}
+    .timeline-item{position:relative;margin-bottom:2rem}
+    .timeline-item::before{content:'';position:absolute;left:-26px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--gradient-main);box-shadow:var(--shadow-glow-purple)}
+    .timeline-year{font-family:var(--font-display);font-weight:700;color:var(--purple-light);font-size:.9rem;margin-bottom:4px}
+    .timeline-desc{font-size:.85rem;color:var(--text-secondary);line-height:1.6}
+    @media(max-width:768px){.story-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div id="toastContainer" class="toast-container"></div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo"><div class="logo-icon">🚀</div>NexLearn</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="signin.html">Sign In</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="signin.html" class="btn btn-outline">Sign In</a>
+    <a href="signup.html" class="btn btn-primary">Get Started</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+  <div class="mobile-actions">
+    <a href="signin.html" class="btn btn-outline">Sign In</a>
+    <a href="signup.html" class="btn btn-primary">Get Started</a>
+  </div>
+</div>
+
+<div class="page-wrapper">
+  <!-- ABOUT HERO -->
+  <section class="about-hero">
+    <div class="container">
+      <div class="section-tag animate-fade">🏢 Tentang Kami</div>
+      <h1 class="section-title animate-fade-up" style="max-width:700px;margin:0 auto .8rem">Membangun Generasi <span>Digital</span> Indonesia</h1>
+      <p class="section-subtitle animate-fade-up-d1">Sejak 2020, NexLearn berkomitmen menghadirkan pendidikan teknologi berkualitas tinggi yang dapat diakses oleh siapa saja, di mana saja.</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section>
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-text reveal">
+          <div class="section-tag">📖 Cerita Kami</div>
+          <h2 class="section-title" style="text-align:left">Dari Mimpi Menjadi <span>Kenyataan</span></h2>
+          <p>NexLearn lahir dari keresahan tiga orang founder yang melihat kesenjangan besar antara kebutuhan industri teknologi dan kualitas pendidikan yang tersedia.</p>
+          <p>Berawal dari garasi kecil di Jakarta, kami memulai dengan 10 kursus gratis dan 500 pelajar pertama. Kini, NexLearn telah menjadi platform edukasi teknologi terbesar di Indonesia.</p>
+          <p>Misi kami sederhana: <strong style="color:var(--purple-light)">demokratisasi pendidikan teknologi</strong> agar setiap orang Indonesia punya kesempatan yang sama untuk berkembang di era digital.</p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2020</div>
+              <div class="timeline-desc">NexLearn didirikan dengan 10 kursus dan 500 pelajar pertama</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2021</div>
+              <div class="timeline-desc">Meraih 10.000 pelajar aktif dan meluncurkan program sertifikasi</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2022</div>
+              <div class="timeline-desc">Ekspansi ke 5 negara Asia Tenggara, 500+ kursus tersedia</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2023</div>
+              <div class="timeline-desc">Bermitra dengan 100+ perusahaan untuk program upskilling karyawan</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2024</div>
+              <div class="timeline-desc">50.000+ pelajar aktif dari 15+ negara, 1200+ kursus premium</div>
+            </div>
+          </div>
+        </div>
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-num" data-target="50000" data-suffix="+">0</div>
+            <div class="stat-label">Pelajar Aktif</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="1200" data-suffix="+">0</div>
+            <div class="stat-label">Kursus Tersedia</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="200" data-suffix="+">0</div>
+            <div class="stat-label">Instruktur Expert</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="15" data-suffix="+">0</div>
+            <div class="stat-label">Negara Terjangkau</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">💎 Nilai-Nilai Kami</div>
+        <h2 class="section-title">Prinsip yang <span>Membimbing</span> Kami</h2>
+        <p class="section-subtitle">Setiap keputusan yang kami buat didasarkan pada nilai-nilai inti ini.</p>
+      </div>
+      <div class="values-grid">
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(108,99,255,.15)">🎯</div>
+          <div class="value-title">Inovasi</div>
+          <p class="value-desc">Kami selalu mengadopsi teknologi dan metode pembelajaran terbaru untuk memberikan pengalaman belajar terbaik.</p>
+        </div>
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(0,212,255,.12)">🤝</div>
+          <div class="value-title">Kolaborasi</div>
+          <p class="value-desc">Belajar bersama lebih baik. Kami membangun komunitas yang saling mendukung dan menginspirasi.</p>
+        </div>
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(255,101,132,.12)">🌟</div>
+          <div class="value-title">Kualitas</div>
+          <p class="value-desc">Setiap konten melewati review ketat untuk memastikan standar kualitas tertinggi bagi pelajar kami.</p>
+        </div>
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(74,222,128,.12)">🌍</div>
+          <div class="value-title">Inklusif</div>
+          <p class="value-desc">Pendidikan berkualitas harus bisa diakses oleh siapa saja, tanpa memandang latar belakang.</p>
+        </div>
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(251,191,36,.12)">💡</div>
+          <div class="value-title">Kreativitas</div>
+          <p class="value-desc">Kami mendorong pelajar untuk berpikir out-of-the-box dan menuangkan ide-ide kreatif dalam proyek.</p>
+        </div>
+        <div class="card reveal">
+          <div class="value-icon" style="background:rgba(168,85,247,.12)">🔒</div>
+          <div class="value-title">Kepercayaan</div>
+          <p class="value-desc">Transparansi dan integritas adalah fondasi dari setiap hubungan yang kami bangun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">👥 Tim Kami</div>
+        <h2 class="section-title">Orang-Orang <span>Hebat</span> di Balik NexLearn</h2>
+        <p class="section-subtitle">Tim kecil dengan mimpi besar untuk mengubah pendidikan Indonesia.</p>
+      </div>
+      <div class="team-grid">
+        <div class="card team-card reveal">
+          <div class="team-avatar" style="background:var(--gradient-main)">AW</div>
+          <div class="team-name">Andi Wijaya</div>
+          <div class="team-role">CEO & Co-Founder</div>
+          <p class="team-bio">Ex-Google Engineer dengan 10+ tahun pengalaman. Visioner di balik platform NexLearn.</p>
+        </div>
+        <div class="card team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#ff6584,#f43f5e)">SD</div>
+          <div class="team-name">Sari Dewi</div>
+          <div class="team-role">CTO & Co-Founder</div>
+          <p class="team-bio">Full-stack developer handal. Merancang arsitektur platform yang melayani jutaan pengguna.</p>
+        </div>
+        <div class="card team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#00d4ff,#0ea5e9)">RP</div>
+          <div class="team-name">Rizky Pratama</div>
+          <div class="team-role">Head of Content</div>
+          <p class="team-bio">Kurator konten berpengalaman yang memastikan kualitas setiap kursus memenuhi standar industri.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-section reveal" style="background:var(--gradient-card);border:1px solid var(--border-color);border-radius:var(--radius-xl);padding:4rem 2rem;text-align:center;position:relative;overflow:hidden">
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;margin-bottom:1rem">Bergabung Bersama Kami 🚀</h2>
+        <p style="color:var(--text-secondary);margin-bottom:2rem;max-width:500px;margin-left:auto;margin-right:auto">Jadilah bagian dari komunitas 50.000+ pelajar yang sudah membuktikan kualitas NexLearn.</p>
+        <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap">
+          <a href="signup.html" class="btn btn-primary btn-lg">Daftar Sekarang</a>
+          <a href="contact.html" class="btn btn-outline btn-lg">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo"><div class="logo-icon">🚀</div>NexLearn</a>
+        <p>Platform belajar digital terdepan untuk generasi Indonesia yang siap bersaing di era global.</p>
+        <div class="social-links" style="margin-top:1rem">
+          <a href="#" class="social-link">𝕏</a><a href="#" class="social-link">📸</a><a href="#" class="social-link">in</a><a href="#" class="social-link">▶</a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Platform</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Akun</h4><ul><li><a href="signin.html">Sign In</a></li><li><a href="signup.html">Sign Up</a></li></ul></div>
+      <div class="footer-col"><h4>Bantuan</h4><ul><li><a href="contact.html">Kontak</a></li><li><a href="#">FAQ</a></li><li><a href="#">Privasi</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 NexLearn. Hak Cipta Dilindungi.</p>
+      <p>Dibuat dengan ❤️ untuk Indonesia</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
